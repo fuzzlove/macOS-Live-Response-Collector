@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+mlrc-output/
+mlrc-*-smoke/
+*-evidence/
+*.zip
+MLRC.app/
+Assets/
+*.log
