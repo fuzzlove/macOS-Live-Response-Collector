@@ -1,5 +1,13 @@
 # macOS Live Response Collector (MLRC)
 
+MSAA
+Copyright © 2026 Liquidsky Network Security.
+All Rights Reserved.
+
+This software is proprietary and confidential.
+Unauthorized copying, modification, redistribution, or reverse engineering is prohibited except as expressly permitted by the applicable license agreement.
+-------------
+
 Simple live-response collection for macOS incident response.
 
 MLRC captures volatile and high-value macOS triage artifacts into a timestamped evidence folder with JSON, HTML, ZIP, command transcript, and chain-of-custody manifest output.
